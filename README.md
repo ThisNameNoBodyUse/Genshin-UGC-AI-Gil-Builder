@@ -118,7 +118,5 @@ node .\dist\src\cli\index.js validate <sample.gia|sample.gil>
   https://github.com/HongchengQ/UgcSdkServer
 - `genshin-ts`
   https://github.com/josStorer/genshin-ts
-- `genshin-ts-ai-ecs`
-  参考其本地实现思路与结构设计
 
 项目运行时不依赖这些仓库。
