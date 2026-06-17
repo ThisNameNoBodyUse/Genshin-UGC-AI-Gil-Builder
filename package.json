@@ -1,0 +1,23 @@
+{
+  "name": "genshin-ai-gil-builder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript toolkit for parsing, editing and generating GIA / GIL scene files.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "parse": "node ./dist/src/cli/index.js parse",
+    "export": "node ./dist/src/cli/index.js export",
+    "build:gil": "node ./dist/src/cli/index.js build-gil",
+    "prefab": "node ./dist/src/cli/index.js prefab",
+    "validate": "node ./dist/src/cli/index.js validate"
+  },
+  "dependencies": {
+    "protobufjs": "^7.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,6 @@
+export { parseGia, exportGia } from './formats/gia.js'
+export { parseGil, exportGil } from './formats/gil.js'
+export { createEntity, removeEntity, cloneEntity, buildGil } from './scene/scene-builder.js'
+export { getPrefab, getName, searchPrefab, fuzzySearch, classify, addAlias } from './prefab/prefab-registry.js'
+export type { Scene, SceneEntity, ParseResult, Vec3 } from './types/scene.js'
+export type { Prefab } from './types/prefab.js'
